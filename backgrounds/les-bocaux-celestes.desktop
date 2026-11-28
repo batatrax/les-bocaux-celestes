@@ -1,0 +1,13 @@
+[KMahjonggBackground]
+Name=Celestial Jar Isles — Shore
+Name[fr]=Les Bocaux Célestes — Rivage
+Description=A poetic golden beach with a dark, quiet playing area, a tiny crab and a turtle in a bottle-world.
+Description[fr]=Une plage dorée poétique avec une zone de jeu sombre et paisible, un petit crabe et une tortue dans un bocal-monde.
+VersionFormat=1
+Author=Batatrax; created with OpenAI Codex and OpenAI ImageGen
+Version=1.0
+Copyright=2026 Batatrax
+License=CC0-1.0
+Type=SVG
+FileName=les-bocaux-celestes.svg
+Tiled=0

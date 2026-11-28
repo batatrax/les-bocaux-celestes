@@ -1,0 +1,17 @@
+[KMahjonggTileset]
+Name=Celestial Jar Isles
+Name[fr]=Les Bocaux Célestes
+Description=Poetic sand-porcelain tiles with bottle-worlds, winged turtles and celestial shoreline symbols, designed to keep tall stacks easy to read.
+Description[fr]=Tuiles poétiques en porcelaine sable peuplées de bocaux-mondes, de tortues ailées et de symboles célestes du rivage, conçues pour préserver la lisibilité des piles élevées.
+VersionFormat=1
+Author=Batatrax; creative assistance by Gemini and OpenAI Codex; KDE relief base by KDE Games contributors
+Version=1.0
+Copyright=2026 Batatrax; KDE relief copyright its respective contributors
+License=GPL-2.0-or-later
+FileName=les-bocaux-celestes.svg
+LevelOffsetX=12
+LevelOffsetY=12
+TileFaceHeight=89
+TileFaceWidth=69
+TileHeight=116
+TileWidth=96
